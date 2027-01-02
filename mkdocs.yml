@@ -7,7 +7,7 @@ repo_name: frcdesign/FRCDesign.org
 repo_url: https://github.com/frcdesign/FRCDesign.org
 edit_uri: edit/main/FRCDesign.org-DavidDev/docs/
 
-copyright: "<a href='https://wcproducts.com/' target='_blank'><img src='/img/footer/WCP.webp' width=15% height=15% style='float:right'></a> <br> <strong>8092 - Greatest of All Times</strong><br><br> Robotunuz için özel lazer kesilmiş parçalar mı lazım? Sponsorumuz <a href='https://go.fabworks.com/frcdesign' class='footerlink'/>Fabworks</a>'i kontrol edin."
+copyright: "<a href='https://wcproducts.com/' target='_blank'><img src='/img/footer/WCP.webp' width=15% height=15% style='float:right'></a> <br> <strong>8092 - Greatest of All Times</strong><br><br> Robotunuz için özel lazer kesilmiş parçalar mı lazım? Sponsorumuz <a href='https://go.fabworks.com/frcdesign' class='footerlink'/>Fabworks</a>'i kontrol edin.<br><a href='https://www.8092.tr/cerez-politikasi/' data-cerez>Çerez tercihleri</a>"
 # Configuration
 theme:
   name: material
